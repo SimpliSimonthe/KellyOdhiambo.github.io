@@ -41,27 +41,3 @@ Make the claim in your cover letter or statement of purpose, then link the evide
 
 Each case-study card has a `#link` button that copies its deep link.
 
-## Deploy to GitHub Pages
-
-1. Sign in to GitHub and click **+ > New repository**.
-2. Name it exactly `SimpliSimonthe.github.io`, set it to **Public**, and click **Create repository**.
-3. Click **uploading an existing file**, then drag in `index.html`, `README.md` and the `assets` folder (keep the folder, so the PDF stays at `assets/Kelly_Desmond_Odhiambo_CV.pdf`).
-4. Click **Commit changes** to `main`.
-5. Open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-6. Wait 1 to 2 minutes and open https://simplisimonthe.github.io/.
-
-If you use another repository name, the site will be at `https://simplisimonthe.github.io/<repo-name>/`. In that case update the `canonical` and `og:url` lines in `index.html`.
-
-## Update the site
-
-- **New CV:** replace `assets/Kelly_Desmond_Odhiambo_CV.pdf`, keeping the filename.
-- **New case study:** copy one `<article class="card">` inside `id="cards"`, give it a unique `id`, and set `data-c` to one or more of `modeling bi python gov`.
-- **Change a number:** search `index.html` for the figure. Update it in the hero strip and in the matching case study, and in the CV.
-- **USD figures:** conversions use about KES 129 per US$1 (footnote 1 on the page). Adjust them if the rate moves.
-- After any change, commit to `main`. GitHub Pages republishes in about a minute.
-
-## Before you share the link
-
-- Open the live site on a phone and a laptop, and click Resume (PDF), LinkedIn, GitHub and Copy email.
-- Charts marked "illustrative" are schematics, not client data. Case studies use sanitised figures to protect employer confidentiality.
-- Only publish figures you can evidence from your CV or documents.
