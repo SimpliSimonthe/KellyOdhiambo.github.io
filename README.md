@@ -1,6 +1,6 @@
 # Kelly Desmond Odhiambo, CPA(K) — Finance & Analytics Portfolio
 
-Live site: https://simplisimonthe.github.io/
+Live site: https://simplisimonthe.github.io/KellyOdhiambo.github.io/
 
 A single-page portfolio for finance, FP&A, credit-risk and BI roles, and for academic and scholarship applications. It shows five case studies (problem, action, result), a core-capabilities stack, a career timeline, credentials and a research direction, each with the evidence behind the numbers.
 
